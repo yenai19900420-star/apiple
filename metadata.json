@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 3d手势交互",
+  "description": "A high-fidelity 3D interactive experience featuring a luxury morphing Christmas tree with cinematic lighting and particle effects.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
